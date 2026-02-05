@@ -1,0 +1,1380 @@
+[
+    {
+        "mktu_classes": null,
+        "query": "ON AND GO",
+        "scores": [
+            {
+                "es_id": "www1.fips.ru__118705__rutm",
+                "mktu": [
+                    7,
+                    8,
+                    12,
+                    16,
+                    35,
+                    37,
+                    42
+                ],
+                "name": "АНД",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=118705&TypeFile=html"
+            },
+            {
+                "es_id": "www1.fips.ru__379880__rutm",
+                "mktu": [
+                    6,
+                    9
+                ],
+                "name": "АНД",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=379880&TypeFile=html"
+            },
+            {
+                "es_id": "app_2025717267",
+                "mktu": [
+                    2
+                ],
+                "name": "АНД",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_2025717270",
+                "mktu": [
+                    16,
+                    35,
+                    41,
+                    42
+                ],
+                "name": "АНД",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_2025728581",
+                "mktu": [
+                    2,
+                    16,
+                    35,
+                    41,
+                    42
+                ],
+                "name": "АНД",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_2023806881",
+                "mktu": [
+                    10
+                ],
+                "name": "ГОУ-ОН",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_2022784017",
+                "mktu": [
+                    5,
+                    10
+                ],
+                "name": "ГОУ-ОН",
+                "publication_url": null
+            },
+            {
+                "es_id": "www1.fips.ru__947685__rutm",
+                "mktu": [
+                    5,
+                    10
+                ],
+                "name": "ГОУ-ОН",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=947685&TypeFile=html"
+            }
+        ]
+    },
+    {
+        "mktu_classes": null,
+        "query": "PORCELAIN BRUSH",
+        "scores": [
+            {
+                "es_id": "madrid_673824_RO",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.673824"
+            },
+            {
+                "es_id": "madrid_673824_CH",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.673824"
+            },
+            {
+                "es_id": "madrid_673824_RU",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.673824"
+            },
+            {
+                "es_id": "madrid_673824_SI",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.673824"
+            },
+            {
+                "es_id": "madrid_673824_SK",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.673824"
+            },
+            {
+                "es_id": "madrid_673824_UA",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.673824"
+            },
+            {
+                "es_id": "app_madrid_673824_BG",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_673824_CH",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_673824_SI",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_673824_MC",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_673824_LV",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_673824_HR",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_673824_PL",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_673824_MA",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_673824_HU",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_673824_RO",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_673824_KZ",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_673824_SK",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_673824_UA",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_673824_EG",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_673824_RU",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_673824_YU",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "madrid_673824_BY",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.673824"
+            },
+            {
+                "es_id": "madrid_673824_MC",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.673824"
+            },
+            {
+                "es_id": "madrid_673824_MA",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.673824"
+            },
+            {
+                "es_id": "madrid_673824_DZ",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.673824"
+            },
+            {
+                "es_id": "madrid_673824_KZ",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.673824"
+            },
+            {
+                "es_id": "madrid_673824_HR",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.673824"
+            },
+            {
+                "es_id": "app_madrid_673824_UZ",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "madrid_673824_UZ",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.673824"
+            },
+            {
+                "es_id": "madrid_673824_HU",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.673824"
+            },
+            {
+                "es_id": "madrid_673824_LV",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.673824"
+            },
+            {
+                "es_id": "app_madrid_673824_BY",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_673824_DZ",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_673824_CZ",
+                "mktu": [
+                    3
+                ],
+                "name": "BRUSH / BLUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "madrid_1217985A_CN",
+                "mktu": [
+                    7,
+                    9,
+                    37,
+                    42
+                ],
+                "name": "BRUSH",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.1217985A"
+            },
+            {
+                "es_id": "madrid_1217985_MX",
+                "mktu": [
+                    7,
+                    9,
+                    37,
+                    42
+                ],
+                "name": "BRUSH",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.1217985"
+            },
+            {
+                "es_id": "madrid_1217985_CN",
+                "mktu": [
+                    7,
+                    9,
+                    37,
+                    42
+                ],
+                "name": "BRUSH",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.1217985"
+            },
+            {
+                "es_id": "app_2015713009",
+                "mktu": [
+                    35,
+                    44
+                ],
+                "name": "BRUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "www1.fips.ru__362278__rutm",
+                "mktu": [
+                    7,
+                    12,
+                    35,
+                    42
+                ],
+                "name": "BRUSH",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=362278&TypeFile=html"
+            },
+            {
+                "es_id": "www1.fips.ru__106140__rutm",
+                "mktu": [
+                    20,
+                    25,
+                    29
+                ],
+                "name": "BRUSH",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=106140&TypeFile=html"
+            },
+            {
+                "es_id": "app_2023826539",
+                "mktu": [
+                    3,
+                    29,
+                    30,
+                    35,
+                    41,
+                    43,
+                    44
+                ],
+                "name": "BRUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "www1.fips.ru__581459__rutm",
+                "mktu": [
+                    35,
+                    44
+                ],
+                "name": "BRUSH",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=581459&TypeFile=html"
+            },
+            {
+                "es_id": "app_madrid_1217985_CN",
+                "mktu": [
+                    7,
+                    9,
+                    37,
+                    42
+                ],
+                "name": "BRUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_1217985A_CN",
+                "mktu": [
+                    7,
+                    9,
+                    37,
+                    42
+                ],
+                "name": "BRUSH",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_1217985_MX",
+                "mktu": [
+                    7,
+                    9,
+                    37,
+                    42
+                ],
+                "name": "BRUSH",
+                "publication_url": null
+            }
+        ]
+    },
+    {
+        "mktu_classes": null,
+        "query": "МОЕСНТ",
+        "scores": [
+            {
+                "es_id": "app_2023715631",
+                "mktu": [
+                    9,
+                    35,
+                    38,
+                    42
+                ],
+                "name": "МОЙСНТ",
+                "publication_url": null
+            },
+            {
+                "es_id": "www1.fips.ru__955842__rutm",
+                "mktu": [
+                    9,
+                    35,
+                    38,
+                    42
+                ],
+                "name": "МОЙСНТ",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=955842&TypeFile=html"
+            },
+            {
+                "es_id": "www1.fips.ru__126597__rutm",
+                "mktu": [
+                    19,
+                    24,
+                    25,
+                    31,
+                    35,
+                    39,
+                    42
+                ],
+                "name": "MECHTA МЕСНТА",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=126597&TypeFile=html"
+            },
+            {
+                "es_id": "www1.fips.ru__563350__rutm",
+                "mktu": [
+                    7,
+                    8,
+                    9,
+                    12,
+                    35,
+                    39
+                ],
+                "name": "МАСНТ MACHT",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=563350&TypeFile=html"
+            }
+        ]
+    },
+    {
+        "mktu_classes": null,
+        "query": "APEIRON",
+        "scores": [
+            {
+                "es_id": "app_2020719793",
+                "mktu": [
+                    6,
+                    19,
+                    20
+                ],
+                "name": "APEIRON",
+                "publication_url": null
+            },
+            {
+                "es_id": "madrid_1564413_SG",
+                "mktu": [
+                    35,
+                    36
+                ],
+                "name": "APEIRON",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.1564413"
+            },
+            {
+                "es_id": "app_2018752717",
+                "mktu": [
+                    32,
+                    33
+                ],
+                "name": "APEIRON",
+                "publication_url": null
+            },
+            {
+                "es_id": "www1.fips.ru__802294__rutm",
+                "mktu": [
+                    6,
+                    19,
+                    20
+                ],
+                "name": "APEIRON",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=802294&TypeFile=html"
+            },
+            {
+                "es_id": "app_madrid_1564413_KR",
+                "mktu": [
+                    35,
+                    36
+                ],
+                "name": "APEIRON",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_1564413_SG",
+                "mktu": [
+                    35,
+                    36
+                ],
+                "name": "APEIRON",
+                "publication_url": null
+            },
+            {
+                "es_id": "madrid_1564413_US",
+                "mktu": [
+                    35,
+                    36
+                ],
+                "name": "APEIRON",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.1564413"
+            },
+            {
+                "es_id": "madrid_1564413_CA",
+                "mktu": [
+                    35,
+                    36
+                ],
+                "name": "APEIRON",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.1564413"
+            },
+            {
+                "es_id": "madrid_1564413_KR",
+                "mktu": [
+                    35,
+                    36
+                ],
+                "name": "APEIRON",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.1564413"
+            },
+            {
+                "es_id": "app_madrid_1564413_CA",
+                "mktu": [
+                    35,
+                    36
+                ],
+                "name": "APEIRON",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_1564413_US",
+                "mktu": [
+                    35,
+                    36
+                ],
+                "name": "APEIRON",
+                "publication_url": null
+            }
+        ]
+    },
+    {
+        "mktu_classes": null,
+        "query": "KIKKI",
+        "scores": [
+            {
+                "es_id": "madrid_570991_CH",
+                "mktu": [
+                    20,
+                    24,
+                    25,
+                    28
+                ],
+                "name": "KIKKI ALLINEY",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.570991"
+            },
+            {
+                "es_id": "madrid_570991_BX",
+                "mktu": [
+                    20,
+                    24,
+                    25,
+                    28
+                ],
+                "name": "KIKKI ALLINEY",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.570991"
+            },
+            {
+                "es_id": "madrid_570991_ES",
+                "mktu": [
+                    20,
+                    24,
+                    25,
+                    28
+                ],
+                "name": "KIKKI ALLINEY",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.570991"
+            },
+            {
+                "es_id": "app_madrid_570991_MC",
+                "mktu": [
+                    20,
+                    24,
+                    25,
+                    28
+                ],
+                "name": "KIKKI ALLINEY",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_570991_ES",
+                "mktu": [
+                    20,
+                    24,
+                    25,
+                    28
+                ],
+                "name": "KIKKI ALLINEY",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_570991_CH",
+                "mktu": [
+                    20,
+                    24,
+                    25,
+                    28
+                ],
+                "name": "KIKKI ALLINEY",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_570991_BX",
+                "mktu": [
+                    20,
+                    24,
+                    25,
+                    28
+                ],
+                "name": "KIKKI ALLINEY",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_570991_PT",
+                "mktu": [
+                    20,
+                    24,
+                    25,
+                    28
+                ],
+                "name": "KIKKI ALLINEY",
+                "publication_url": null
+            },
+            {
+                "es_id": "madrid_570991_DE",
+                "mktu": [
+                    20,
+                    24,
+                    25,
+                    28
+                ],
+                "name": "KIKKI ALLINEY",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.570991"
+            },
+            {
+                "es_id": "madrid_570991_FR",
+                "mktu": [
+                    20,
+                    24,
+                    25,
+                    28
+                ],
+                "name": "KIKKI ALLINEY",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.570991"
+            },
+            {
+                "es_id": "madrid_570991_PT",
+                "mktu": [
+                    20,
+                    24,
+                    25,
+                    28
+                ],
+                "name": "KIKKI ALLINEY",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.570991"
+            },
+            {
+                "es_id": "madrid_570991_MC",
+                "mktu": [
+                    20,
+                    24,
+                    25,
+                    28
+                ],
+                "name": "KIKKI ALLINEY",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.570991"
+            },
+            {
+                "es_id": "app_madrid_570991_DE",
+                "mktu": [
+                    20,
+                    24,
+                    25,
+                    28
+                ],
+                "name": "KIKKI ALLINEY",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_570991_FR",
+                "mktu": [
+                    20,
+                    24,
+                    25,
+                    28
+                ],
+                "name": "KIKKI ALLINEY",
+                "publication_url": null
+            }
+        ]
+    },
+    {
+        "mktu_classes": null,
+        "query": "VEDMA",
+        "scores": [
+            {
+                "es_id": "app_2019765602",
+                "mktu": [
+                    3
+                ],
+                "name": "ESTEL VEDMA KRASOTA STRASHNAYA SILA",
+                "publication_url": null
+            },
+            {
+                "es_id": "www1.fips.ru__762427__rutm",
+                "mktu": [
+                    3
+                ],
+                "name": "ESTEL VEDMA KRASOTA STRASHNAYA SILA",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=762427&TypeFile=html"
+            },
+            {
+                "es_id": "app_2023756548",
+                "mktu": [
+                    4,
+                    14,
+                    20,
+                    28,
+                    35,
+                    41,
+                    44
+                ],
+                "name": "BELAYA VEDMA",
+                "publication_url": null
+            },
+            {
+                "es_id": "www1.fips.ru__1010868__rutm",
+                "mktu": [
+                    4,
+                    14,
+                    20,
+                    28,
+                    35,
+                    41,
+                    44
+                ],
+                "name": "BELAYA VEDMA",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=1010868&TypeFile=html"
+            },
+            {
+                "es_id": "www1.fips.ru__920650__rutm",
+                "mktu": [
+                    3,
+                    14,
+                    21,
+                    23,
+                    25,
+                    32,
+                    33,
+                    35
+                ],
+                "name": "VA'VEDMA",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=920650&TypeFile=html"
+            },
+            {
+                "es_id": "app_2020734877",
+                "mktu": [
+                    3
+                ],
+                "name": "ESTEL MYSTERIA BY VEDMA",
+                "publication_url": null
+            },
+            {
+                "es_id": "www1.fips.ru__785204__rutm",
+                "mktu": [
+                    3
+                ],
+                "name": "ESTEL MYSTERIA BY VEDMA",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=785204&TypeFile=html"
+            },
+            {
+                "es_id": "www1.fips.ru__905706__rutm",
+                "mktu": [
+                    25,
+                    35,
+                    40
+                ],
+                "name": "VEDMA",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=905706&TypeFile=html"
+            },
+            {
+                "es_id": "app_2022725998",
+                "mktu": [
+                    3
+                ],
+                "name": "VEDMA",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_2022741074",
+                "mktu": [
+                    25,
+                    35,
+                    40
+                ],
+                "name": "VEDMA",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_2022754683",
+                "mktu": [
+                    5
+                ],
+                "name": "ЛАВКА ВЕДМАГА",
+                "publication_url": null
+            },
+            {
+                "es_id": "www1.fips.ru__923113__rutm",
+                "mktu": [
+                    5
+                ],
+                "name": "ЛАВКА ВЕДМАГА",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=923113&TypeFile=html"
+            },
+            {
+                "es_id": "www1.fips.ru__279264__rutm",
+                "mktu": [
+                    1,
+                    16
+                ],
+                "name": "ВЕДЬМА",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=279264&TypeFile=html"
+            },
+            {
+                "es_id": "www1.fips.ru__762429__rutm",
+                "mktu": [
+                    3
+                ],
+                "name": "VEDMA BY ESTEL",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=762429&TypeFile=html"
+            },
+            {
+                "es_id": "app_2019765619",
+                "mktu": [
+                    3
+                ],
+                "name": "VEDMA BY ESTEL",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_2023729352",
+                "mktu": [
+                    4,
+                    14,
+                    20,
+                    28,
+                    35,
+                    41,
+                    44
+                ],
+                "name": "БЕЛАЯ ВЕДЬМА @BELAYA_VEDMA",
+                "publication_url": null
+            }
+        ]
+    },
+    {
+        "mktu_classes": null,
+        "query": "MADE IN ST. PETERSBURG",
+        "scores": [
+            {
+                "es_id": "www1.fips.ru__125050__rutm",
+                "mktu": [
+                    35,
+                    39,
+                    42
+                ],
+                "name": "ST PETERSBURG ST PETERSBURG",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=125050&TypeFile=html"
+            },
+            {
+                "es_id": "www1.fips.ru__150591__rutm",
+                "mktu": [
+                    41
+                ],
+                "name": "ST.PETERSBURG OPEN ST PETERSBURG PETERSBURG",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=150591&TypeFile=html"
+            },
+            {
+                "es_id": "www1.fips.ru__502175__rutm",
+                "mktu": [
+                    41
+                ],
+                "name": "PETERSBURG BALLET ST.PETERSBURG",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=502175&TypeFile=html"
+            },
+            {
+                "es_id": "www1.fips.ru__460278__rutm",
+                "mktu": [
+                    15
+                ],
+                "name": "ST. PETERSBURG",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=460278&TypeFile=html"
+            },
+            {
+                "es_id": "app_madrid_1104740_EM",
+                "mktu": [
+                    15
+                ],
+                "name": "ST. PETERSBURG",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_madrid_1104740_US",
+                "mktu": [
+                    15
+                ],
+                "name": "ST. PETERSBURG",
+                "publication_url": null
+            },
+            {
+                "es_id": "madrid_1104740_US",
+                "mktu": [
+                    15
+                ],
+                "name": "ST. PETERSBURG",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.1104740"
+            },
+            {
+                "es_id": "madrid_1104740_EM",
+                "mktu": [
+                    15
+                ],
+                "name": "ST. PETERSBURG",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.1104740"
+            },
+            {
+                "es_id": "madrid_1104740_UA",
+                "mktu": [
+                    15
+                ],
+                "name": "ST. PETERSBURG",
+                "publication_url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.1104740"
+            },
+            {
+                "es_id": "app_madrid_1104740_UA",
+                "mktu": [
+                    15
+                ],
+                "name": "ST. PETERSBURG",
+                "publication_url": null
+            },
+            {
+                "es_id": "www1.fips.ru__641035__rutm",
+                "mktu": [
+                    14,
+                    21,
+                    26,
+                    33
+                ],
+                "name": "ST PETERSBURG ST.PETERSBURG",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=641035&TypeFile=html"
+            },
+            {
+                "es_id": "app_2024738357",
+                "mktu": [
+                    18,
+                    25,
+                    35
+                ],
+                "name": "ДЕКАБРЬ MADE IN ST. PETERSBURG",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_2023789680",
+                "mktu": [
+                    19,
+                    35
+                ],
+                "name": "RAEDSTONE MADE IN ST.PETERSBURG",
+                "publication_url": null
+            },
+            {
+                "es_id": "www1.fips.ru__180065__rutm",
+                "mktu": [
+                    35,
+                    36,
+                    39,
+                    41,
+                    42
+                ],
+                "name": "ST.PETERSBURG MESSE ST PETERSBURG",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=180065&TypeFile=html"
+            }
+        ]
+    },
+    {
+        "mktu_classes": null,
+        "query": "FAKTURA",
+        "scores": [
+            {
+                "es_id": "app_2017719210",
+                "mktu": [
+                    41
+                ],
+                "name": "ФАКТУРА SCHOOL",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_2020775787",
+                "mktu": [
+                    25,
+                    35,
+                    41
+                ],
+                "name": "ФАКТУРА SCHOOL",
+                "publication_url": null
+            },
+            {
+                "es_id": "www1.fips.ru__869139__rutm",
+                "mktu": [
+                    41
+                ],
+                "name": "ФАКТУРА SCHOOL",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=869139&TypeFile=html"
+            },
+            {
+                "es_id": "app_2017706005",
+                "mktu": [
+                    37
+                ],
+                "name": "ФАКТУРА",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_2016711654",
+                "mktu": [
+                    20,
+                    24,
+                    35
+                ],
+                "name": "ФАКТУРА",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_2017729805",
+                "mktu": [
+                    2
+                ],
+                "name": "ФАКТУРА",
+                "publication_url": null
+            },
+            {
+                "es_id": "www1.fips.ru__630076__rutm",
+                "mktu": [
+                    20,
+                    24
+                ],
+                "name": "ФАКТУРА",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=630076&TypeFile=html"
+            },
+            {
+                "es_id": "www1.fips.ru__679670__rutm",
+                "mktu": [
+                    37
+                ],
+                "name": "ФАКТУРА",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=679670&TypeFile=html"
+            },
+            {
+                "es_id": "app_2025720821",
+                "mktu": [
+                    32,
+                    35
+                ],
+                "name": "ФАКТУРА",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_2021720902",
+                "mktu": [
+                    2
+                ],
+                "name": "FAKTURA",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_2020726201",
+                "mktu": [
+                    25,
+                    40
+                ],
+                "name": "FAKTURA",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_2020774984",
+                "mktu": [
+                    18,
+                    25,
+                    40
+                ],
+                "name": "FAKTURA",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_2017729806",
+                "mktu": [
+                    2
+                ],
+                "name": "FAKTURA",
+                "publication_url": null
+            },
+            {
+                "es_id": "www1.fips.ru__219306__rutm",
+                "mktu": [
+                    9,
+                    16,
+                    20,
+                    35,
+                    36,
+                    37,
+                    38,
+                    40,
+                    41,
+                    42
+                ],
+                "name": "FAKTURA",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=219306&TypeFile=html"
+            },
+            {
+                "es_id": "app_2022738629",
+                "mktu": [
+                    1
+                ],
+                "name": "ФАКТУРА FACKTURA",
+                "publication_url": null
+            },
+            {
+                "es_id": "www1.fips.ru__941524__rutm",
+                "mktu": [
+                    1
+                ],
+                "name": "ФАКТУРА FACKTURA",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=941524&TypeFile=html"
+            },
+            {
+                "es_id": "app_2020762001",
+                "mktu": [
+                    35,
+                    36,
+                    38,
+                    41,
+                    42
+                ],
+                "name": "M-FAKTURA",
+                "publication_url": null
+            },
+            {
+                "es_id": "www1.fips.ru__820227__rutm",
+                "mktu": [
+                    35,
+                    36,
+                    41,
+                    42
+                ],
+                "name": "M-FAKTURA",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=820227&TypeFile=html"
+            }
+        ]
+    },
+    {
+        "mktu_classes": null,
+        "query": "PINKY MOON",
+        "scores": [
+            {
+                "es_id": "app_2024739099",
+                "mktu": [
+                    30
+                ],
+                "name": "ПИНКИ ВИНКИ",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_2024733913",
+                "mktu": [
+                    16
+                ],
+                "name": "ПОНКА ПИНК",
+                "publication_url": null
+            },
+            {
+                "es_id": "app_2023727340",
+                "mktu": [
+                    3
+                ],
+                "name": "PINKY MOON",
+                "publication_url": null
+            },
+            {
+                "es_id": "www1.fips.ru__158146__rutm",
+                "mktu": [
+                    19,
+                    20,
+                    37,
+                    39,
+                    42
+                ],
+                "name": "MOON МООН",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=158146&TypeFile=html"
+            }
+        ]
+    },
+    {
+        "mktu_classes": null,
+        "query": "NESKROMNO",
+        "scores": [
+            {
+                "es_id": "app_2023801924",
+                "mktu": [
+                    25,
+                    35
+                ],
+                "name": "НЕСКРОМНЫЙ ВОПРОС",
+                "publication_url": null
+            },
+            {
+                "es_id": "www1.fips.ru__1033927__rutm",
+                "mktu": [
+                    25,
+                    35
+                ],
+                "name": "НЕСКРОМНЫЙ ВОПРОС",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=1033927&TypeFile=html"
+            },
+            {
+                "es_id": "www1.fips.ru__1012946__rutm",
+                "mktu": [
+                    14,
+                    18,
+                    25
+                ],
+                "name": "NE.SKROMNO NS",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=1012946&TypeFile=html"
+            },
+            {
+                "es_id": "www1.fips.ru__919833__rutm",
+                "mktu": [
+                    5,
+                    10,
+                    35
+                ],
+                "name": "НЕСКРОМНО PRO",
+                "publication_url": "https://www1.fips.ru/fips_servl/fips_servlet?DB=RUTM&DocNumber=919833&TypeFile=html"
+            },
+            {
+                "es_id": "app_2022714818",
+                "mktu": [
+                    5,
+                    10,
+                    35
+                ],
+                "name": "НЕСКРОМНО PRO",
+                "publication_url": null
+            }
+        ]
+    }
+]
